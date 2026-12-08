@@ -1,3 +1,5 @@
 .venv/
 __pycache__/
 data/raw/
+.mplcache/
+results/*.pt
