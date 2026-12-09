@@ -1,9 +1,11 @@
 # Device checks
-- Kit: xG24 20 dBm Pro Kit PK6010A Rev. A01 (mainboard BRD4002A A06, radio BRD4187C A01)
-- Chip: EFR32MG24B220F1536IM48 die A1, 1536 kB flash, 256 kB SRAM
-- Adapter firmware: 2v0p1b410; AEM and VCOM supported, VCOM on COM7
-- Studio: v5 at C:\SiliconLabs\SimplicityStudio, Simplicity SDK 2025.6.3 (GA) in %USERPROFILE%\SimplicityStudio\SDKs\simplicity_sdk
-- Board state at first connection: running another person's firmware (LCD showed "calibrating room"), not erased
+- Kit: xG24 10 dBm Pro Kit PK6009A Rev. A01 (mainboard BRD4002A A06 s/n 233217084, radio BRD4186C A01 s/n 250305801)
+- J-Link serial: 440345708
+- Chip: EFR32MG24B210F1536IM48 die A1, 1536 kB flash, 256 kB SRAM
+- Adapter firmware: 1v6p1b373 (upgrade 2v0p1 available, not applied); AEM and VCOM supported, VCOM on COM8
+- Studio: v5 at C:\SiliconLabs\SimplicityStudio, Simplicity SDK 2025.6.3 (GA)
+- Workspace: C:\Users\HP\harisha\studio_ws (outside the repo)
+- Note: PK6010A seen earlier belongs to someone else and is not used
 - Blink: not done
 - MVP math demo: not done
 - Runtime weight change (INT8 / FP16): not done
