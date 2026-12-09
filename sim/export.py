@@ -7,7 +7,7 @@ from baseline import OUT, ROOT, Net, fetch, load, rotate
 
 
 def arr(name, ctype, a, fmt=str):
-    return f"static const {ctype} {name}[{a.size}] = {{" + ",".join(fmt(v) for v in a.flatten().tolist()) + "};\n"
+    return f"static const {ctype} {name}[{a.numel()}] = {{" + ",".join(fmt(v) for v in a.flatten().tolist()) + "};\n"
 
 
 def main():
