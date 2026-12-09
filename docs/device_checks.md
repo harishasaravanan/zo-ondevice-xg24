@@ -7,5 +7,5 @@
 - Workspace: C:\Users\HP\harisha\studio_ws (outside the repo)
 - Note: PK6010A seen earlier belongs to someone else and is not used
 - Blink: done (blink_baremetal, built with SDK 2025.6.3, flashed, LED0 blinks)
-- MVP math demo: not done
-- Runtime weight change (INT8 / FP16): not done
+- MVP math demo: done (runs, prints over VCOM COM8 at 115200)
+- Runtime weight change: FP16 PASS (firmware/r3_test); INT8 path not tested. Small mu (0.001 and below) is lost to FP16 output rounding
