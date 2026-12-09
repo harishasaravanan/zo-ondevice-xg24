@@ -6,6 +6,6 @@
 - Studio: v5 at C:\SiliconLabs\SimplicityStudio, Simplicity SDK 2025.6.3 (GA)
 - Workspace: C:\Users\HP\harisha\studio_ws (outside the repo)
 - Note: PK6010A seen earlier belongs to someone else and is not used
-- Blink: not done
+- Blink: done (blink_baremetal, built with SDK 2025.6.3, flashed, LED0 blinks)
 - MVP math demo: not done
 - Runtime weight change (INT8 / FP16): not done
