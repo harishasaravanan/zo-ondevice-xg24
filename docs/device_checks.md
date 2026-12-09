@@ -9,3 +9,4 @@
 - Blink: done (blink_baremetal, built with SDK 2025.6.3, flashed, LED0 blinks)
 - MVP math demo: done (runs, prints over VCOM COM8 at 115200)
 - Runtime weight change: FP16 PASS (firmware/r3_test); INT8 path not tested. Small mu (0.001 and below) is lost to FP16 output rounding
+- PRNG (R4): PASS, board output equals sim/prng.py on 3 test vectors (firmware/prng_test)
