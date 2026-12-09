@@ -12,3 +12,11 @@ Limits:
 - Some best settings lie on the search-grid edge.
 - PyTorch random generator, not the board PRNG.
 - Shift axis chosen using exact-gradient test accuracy on these subjects.
+
+## Rerun with rounded activations (sim/quant_act.py)
+| Version | FP16 | INT8 | Gap |
+| --- | --- | --- | --- |
+| V1 | 64.5 | 59.9 | 4.6 |
+| V2 | 69.3 | 62.3 | 7.0 |
+
+FP16 outputs rounded to FP16; INT8 outputs use fixed scales (2x headroom, calibrated once per seed). INT8 biases stay float. Hybrid not simulated.
