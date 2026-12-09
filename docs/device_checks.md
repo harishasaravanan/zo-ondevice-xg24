@@ -11,3 +11,4 @@
 - Runtime weight change: FP16 PASS (firmware/r3_test); INT8 path not tested. Small mu (0.001 and below) is lost to FP16 output rounding
 - PRNG (R4): PASS, board output equals sim/prng.py on 3 test vectors (firmware/prng_test)
 - Head eval (FP16, untrained): PASS, board val 18.16 / test 16.73 equal PC; loss differs 25.8667 vs 25.8721 (firmware/head_eval)
+- ZO train FP16 on board, 3 seeds (test at best val): s0 71.35, s1 59.42, s2 61.75, mean 64.17. Sim same settings, 5 seeds: mean 64.5 SD 3.8 (seeds 0-2: 66.90, 61.99, 69.12). Parity holds within noise; board and sim use different RNG streams
