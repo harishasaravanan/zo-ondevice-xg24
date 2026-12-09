@@ -10,3 +10,4 @@
 - MVP math demo: done (runs, prints over VCOM COM8 at 115200)
 - Runtime weight change: FP16 PASS (firmware/r3_test); INT8 path not tested. Small mu (0.001 and below) is lost to FP16 output rounding
 - PRNG (R4): PASS, board output equals sim/prng.py on 3 test vectors (firmware/prng_test)
+- Head eval (FP16, untrained): PASS, board val 18.16 / test 16.73 equal PC; loss differs 25.8667 vs 25.8721 (firmware/head_eval)
