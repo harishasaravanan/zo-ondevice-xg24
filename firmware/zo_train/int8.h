@@ -88,7 +88,7 @@ static void int8_train(void) {
     if (step % 40 == 0) {
       float v = eval_q(NA, NV);
       if (v > bv) { bv = v; bt = eval_q(NA + NV, NT); }
-      if (step % 200 == 0) printf("step %d best_val %.2f test_at_best %.2f\n", step, (double)bv, (double)bt);
+      printf("C int8 %d %.2f\n", step, (double)v);
     }
   }
   printf("INT8 best_val %.2f test_at_best %.2f unchanged %.1f%%\nDONE\n", (double)bv, (double)bt, unchanged / 20.0);
