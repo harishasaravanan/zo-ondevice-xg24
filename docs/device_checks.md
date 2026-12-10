@@ -19,3 +19,4 @@
 - R3 INT8: PASS with CPU dense kernel (not MVP/TFLM)
 - INT8-only ZO seeds 0-4: test 61.99 54.74 60.94 56.37 61.17, mean 59.04 SD 3.26 (CPU kernel; scales calibrated on all samples)
 - Hybrid seeds 0-4: int8 test 66.20 63.04 56.37 67.02 63.51, mean 63.23 SD 4.19 (scales calibrated on all samples)
+- Memory (hybrid build, no backbone): static RAM 21920 B incl 4096 stack, flash 234100 B; peak stack/heap not measured
