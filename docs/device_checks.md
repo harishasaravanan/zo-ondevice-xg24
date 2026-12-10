@@ -16,3 +16,4 @@
 - R7: PASS, board exact gradient vs PyTorch rel err 0.00027 (198 params, seed 4 data)
 - R7: PASS, board exact gradient vs PyTorch rel err 0.00027 (198 params, seed 4 data)
 - Exact gradient FP16 seeds 0-4, lr 0.001 (picked by mean val 73.38): test 75.20 64.21 65.38 74.39 68.07, mean 69.45 SD 5.08
+- R3 INT8: PASS with CPU dense kernel (not MVP/TFLM)
