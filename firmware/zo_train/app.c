@@ -109,6 +109,7 @@ static float evaluate(int start, int count)
   return 100.0f * (float)ok / (float)count;
 }
 
+#include "int8.h"
 void app_init(void)
 {
   for (int k = 0; k < 2048; k++) W1[k] = (float16_t)W1_INIT[k];
