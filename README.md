@@ -6,7 +6,7 @@
 
 ## Board
 1. Simplicity SDK 2025.6.3, GNU ARM 12.2.1; create the MVP math demo project.
-2. Add IO Stream: EUSART (instance `vcom`) and Retarget STDIO, with float printf.
+2. Add IO Stream: EUSART (instance `vcom`) and Retarget STDIO, with linker flag `-u _printf_float`.
 3. Set VCOM flow control to None.
 4. Copy `firmware/zo_train/*` and one `firmware/data/zo_data*.h` (renamed `zo_data.h`) into the project.
 5. Set `ZSEED` in `app.c` to the data seed.

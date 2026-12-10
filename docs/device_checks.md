@@ -21,3 +21,4 @@
 - Hybrid seeds 0-4: int8 test 66.20 63.04 56.37 67.02 63.51, mean 63.23 SD 4.19 (scales calibrated on all samples)
 - Memory (hybrid build, no backbone): static RAM 21920 B incl 4096 stack, flash 234100 B; peak stack/heap not measured
 - R5: PASS, seed 4 val loss 35.69 -> 2.65 (min 1.88, rises later). Peak stack 600/4096 B
+- R11: PASS, fresh clone + new project reproduced seed 0 test 71.35
