@@ -13,3 +13,6 @@
 - Head eval (FP16, untrained): PASS, board val 18.16 / test 16.73 equal PC; loss differs 25.8667 vs 25.8721 (firmware/head_eval)
 - ZO train FP16 on board, 3 seeds (test at best val): s0 71.35, s1 59.42, s2 61.75, mean 64.17. Sim same settings, 5 seeds: mean 64.5 SD 3.8 (seeds 0-2: 66.90, 61.99, 69.12). Parity holds within noise; board and sim use different RNG streams
 - ZO train FP16 seeds 0-4: 71.35 59.42 61.75 65.96 66.67, mean 65.03 SD 4.63. VCOM flow control set to None.
+- R7: PASS, board exact gradient vs PyTorch rel err 0.00027 (198 params, seed 4 data)
+- R7: PASS, board exact gradient vs PyTorch rel err 0.00027 (198 params, seed 4 data)
+- Exact gradient FP16 seeds 0-4, lr 0.001 (picked by mean val 73.38): test 75.20 64.21 65.38 74.39 68.07, mean 69.45 SD 5.08
