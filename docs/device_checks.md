@@ -22,3 +22,4 @@
 - Memory (hybrid build, no backbone): static RAM 21920 B incl 4096 stack, flash 234100 B; peak stack/heap not measured
 - R5: PASS, seed 4 val loss 35.69 -> 2.65 (min 1.88, rises later). Peak stack 600/4096 B
 - R11: PASS, fresh clone + new project reproduced seed 0 test 71.35
+- R2: PASS (fallback path). Hand-written INT8 backbone, board vs PC integer model 0/6400 mismatches; vs float backbone rounded: max 2 LSB, mean 0.139, 99.9% within 1 LSB. Not TFLite/TFLM. 100 shifted test windows, seed 0.
