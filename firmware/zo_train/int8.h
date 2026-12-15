@@ -1,3 +1,5 @@
+#include "em_emu.h"
+#include "sl_udelay.h"
 static int8_t Wq[192], Wp[192], Qh[32 * BS];
 static float bq[6], bp[6], sw, sh, sl;
 static int8_t sat(float v, float lo) { v = rintf(v); return (int8_t)(v > 127.0f ? 127.0f : (v < lo ? lo : v)); }
@@ -41,8 +43,8 @@ static float eval_q(int start, int count) {
 static void int8_train(void) {
   static int8_t z[NP];
   float hmax = 0.0f, lmax = 0.0f, wmax = 0.0f;
-  for (int off = 0; off < NA + NV + NT; off += BS) {
-    int n = (NA + NV + NT - off < BS) ? NA + NV + NT - off : BS;
+  for (int off = 0; off < NA; off += BS) {
+    int n = (NA - off < BS) ? NA - off : BS;
     for (int s = 0; s < n; s++) idxs[s] = off + s;
     load_cols(n); hidden();
     for (int s = 0; s < n; s++) {
