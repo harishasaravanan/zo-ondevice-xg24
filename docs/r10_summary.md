@@ -1,0 +1,1 @@
+R10 target 62.01 (95% of PC float ZO mean best-val 65.28; fixed after board runs). Fwd passes to target FP16: 51200 537600 FAIL 384000 332800. Exact: 12800 10240 28160 5120 12800. INT8: all 5 FAILED (best 62.33 once). Hybrid = FP16 training.
